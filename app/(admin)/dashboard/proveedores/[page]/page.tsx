@@ -2,7 +2,7 @@
 
 import { ProveedoresResponse } from "@/interfaces/ProveedorInterface"
 import { getServerSideProps } from "@/logic/getServerSideProps"
-import ProveedorPagina from "../../../../../components/modal/proveedores/ProveedorPagina"
+import ProveedorPagina from "../../../../../src/components/dashboard/modal/proveedores/ProveedorPagina"
 
 export default async function ProveedoresPage ({
   params

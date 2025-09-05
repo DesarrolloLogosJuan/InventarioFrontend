@@ -2,7 +2,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { Toaster } from "sonner";
-import ReactQueryContext from "../context/ReactQueryContext";
+import ReactQueryContext from "../src/context/ReactQueryContext";
 import Logo from "@/assets/logo.png"
 
 export const metadata: Metadata = {

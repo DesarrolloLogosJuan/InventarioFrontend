@@ -2,7 +2,7 @@
 
 import { RolesResponse } from "@/interfaces/RolInterface"
 import { getServerSideProps } from "@/logic/getServerSideProps"
-import RolesPagina from "../../../../../components/modal/roles/RolesPagina"
+import RolesPagina from "../../../../../src/components/dashboard/modal/roles/RolesPagina"
 
 export default async function RolesPage ({ params }: {
   params: Promise<{ page: string }>

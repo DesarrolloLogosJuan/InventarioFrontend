@@ -1,6 +1,6 @@
 import { ComprasResponse } from "@/interfaces/CompraInterface"
 import { getServerSideProps } from "@/logic/getServerSideProps"
-import CompraPagina from "../../../../../components/modal/compras/CompraPagina"
+import CompraPagina from "../../../../../src/components/dashboard/modal/compras/CompraPagina"
 
 export default async function ComprasPage ({
   params,

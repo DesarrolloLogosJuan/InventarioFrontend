@@ -1,6 +1,6 @@
 import { InsumosResponse } from "@/interfaces/InsumosInterface"
 import { getServerSideProps } from "@/logic/getServerSideProps"
-import InsumosPagina from "../../../../../components/modal/insumos/InsumosPagina"
+import InsumosPagina from "../../../../../src/components/dashboard/modal/insumos/InsumosPagina"
 import { ProveedorInterface } from "@/interfaces/ProveedorInterface"
 import { CategoriaInterface } from "@/interfaces/CategoriaInterface"
 

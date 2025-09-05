@@ -2,7 +2,7 @@
 
 import { UsersResponse } from "@/interfaces/ListUserInterface"
 import { getServerSideProps } from "@/logic/getServerSideProps"
-import UsuariosPagina from "../../../../../components/modal/usuarios/UsuariosPagina"
+import UsuariosPagina from "../../../../../src/components/dashboard/modal/usuarios/UsuariosPagina"
 
 export default async function UsuariosPage ({
   params,

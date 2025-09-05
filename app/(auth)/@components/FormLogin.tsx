@@ -5,8 +5,8 @@ import React, { useEffect, useState } from "react";
 import { toast } from "sonner";
 import { useFormik } from "formik";
 import { SchemaLogin } from "@/schemas/AuthSchemas";
-import { InputForm } from "../../../components/form/InputForm";
-import { Errors } from "../../../components/form/Errors";
+import { InputForm } from "../../../src/components/dashboard/form/InputForm";
+import { Errors } from "../../../src/components/dashboard/form/Errors";
 import { AppRouterInstance } from "next/dist/shared/lib/app-router-context.shared-runtime";
 import { apiURL } from "../../../fonts/helper/global";
 

@@ -2,7 +2,7 @@
 
 import { SalidasResponse } from "@/interfaces/SalidaInterface"
 import { getServerSideProps } from "@/logic/getServerSideProps"
-import SalidasPagina from "../../../../../components/modal/salidas/SalidasPagina"
+import SalidasPagina from "../../../../../src/components/dashboard/modal/salidas/SalidasPagina"
 
 
 export default async function SalidasPage({

@@ -2,7 +2,7 @@
 
 import { CategoriasResponse } from "@/interfaces/CategoriaInterface"
 import { getServerSideProps } from "@/logic/getServerSideProps"
-import { CategoriaPagina } from "../../../../../components/modal/categorias/CategoriaPagina"
+import { CategoriaPagina } from "../../../../../src/components/dashboard/modal/categorias/CategoriaPagina"
 
 export default async function CategoriasPage ({
   params
